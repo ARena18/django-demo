@@ -9,3 +9,6 @@ def home(request):
 	for msg in messages:
 		output += msg.text + "<br>"
 	return HttpResponse(output)
+
+def about(request):
+	return HttpResponse("<h1>A demo django project for Breakout 10!</h1>")
